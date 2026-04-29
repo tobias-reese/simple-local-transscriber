@@ -29,7 +29,6 @@ Im Browser folgende Seiten öffnen und jeweils die Lizenz akzeptieren:
 ### 2. Umgebung einrichten
 
 ```bash
-cd /home/sickboy/ai/transcriber
 ./setup.sh
 # → Token eingeben wenn gefragt
 ```
